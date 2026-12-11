@@ -1,0 +1,11 @@
+{
+  "session-info": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./skills/session/scripts/session_info.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
